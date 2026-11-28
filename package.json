@@ -1,0 +1,36 @@
+{
+  "name": "emme-image-downloader",
+  "version": "1.0.0",
+  "description": "EmmE Image Downloader — Bulk webpage image scanner, smart filter, format converter, ZIP exporter, and studio inspector for Chromium browsers.",
+  "author": "Epun Manula",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/epunmanula/image-downloader-web-browser.git"
+  },
+  "homepage": "https://github.com/epunmanula/image-downloader-web-browser#readme",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc -b && vite build",
+    "test": "vitest run",
+    "test:watch": "vitest"
+  },
+  "dependencies": {
+    "jszip": "^3.10.1",
+    "lucide-react": "^0.468.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "@types/chrome": "^0.0.287",
+    "@types/react": "^18.3.12",
+    "@types/react-dom": "^18.3.12",
+    "@vitejs/plugin-react": "^4.3.4",
+    "jsdom": "^25.0.1",
+    "typescript": "^5.6.3",
+    "vite": "^6.0.3",
+    "vitest": "^2.1.8"
+  }
+}
